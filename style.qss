@@ -1,0 +1,368 @@
+QWidget {
+  font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial;
+  font-size: 14px;
+  color: #101828;
+}
+
+QMainWindow {
+  background: #f6f7fb;
+}
+
+QScrollArea {
+  background: transparent;
+}
+
+QFrame#mainTopBar {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #e6e9f0;
+}
+
+QLabel#mainTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #101828;
+}
+
+QLabel#mainSubtitle {
+  font-size: 12px;
+  color: #667085;
+}
+
+QFrame#browserBar QLineEdit {
+  min-height: 36px;
+}
+
+QLineEdit#noteTitle {
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px 12px;
+}
+
+QLabel#notesPreview {
+  color: #475467;
+}
+
+QLabel#chatPreview {
+  color: #475467;
+  white-space: pre-wrap;
+}
+
+QFrame#panelSchedule,
+QFrame#panelCalendar,
+QFrame#panelNotes,
+QFrame#panelChat {
+  background: #ffffff;
+  border: 1px solid #e6e9f0;
+  border-radius: 16px;
+}
+
+QLabel#cardTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #101828;
+}
+
+QStatusBar {
+  background: #ffffff;
+  border-top: 1px solid #e6e9f0;
+}
+
+QLabel#errorLabel {
+  color: #b00020;
+}
+
+QWidget#welcome {
+  background: #f6f7fb;
+}
+
+QFrame#monitor {
+  background: #63bff0;
+  border-radius: 18px;
+}
+
+QFrame#inner {
+  background: white;
+  border-radius: 12px;
+}
+
+QFrame#stand {
+  background: #63bff0;
+  border-radius: 10px;
+}
+
+QLabel#helloLabel {
+  font-size: 34px;
+  font-weight: 600;
+  color: #111;
+}
+
+QLabel#welcomeLabel {
+  font-size: 16px;
+  color: #333;
+}
+
+QLabel#getStartedLabel {
+  font-size: 14px;
+  color: #333;
+}
+
+QWidget#auth {
+  background: #f6f7fb;
+}
+
+QFrame#authCard {
+  background: white;
+  border-radius: 14px;
+  min-width: 420px;
+}
+
+QLabel#authTitle {
+  font-size: 26px;
+  font-weight: 600;
+  color: #111;
+}
+
+QLineEdit {
+  border: 1px solid #d5d9e3;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+QLineEdit:focus {
+  border: 1px solid #55b7e8;
+}
+
+QPlainTextEdit, QTextEdit {
+  border: 1px solid #d5d9e3;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #ffffff;
+}
+
+QPlainTextEdit:focus, QTextEdit:focus {
+  border: 1px solid #55b7e8;
+}
+
+QGroupBox {
+  background: #ffffff;
+  border: 1px solid #e6e9f0;
+  border-radius: 14px;
+  margin-top: 14px;
+  font-weight: 600;
+}
+
+QGroupBox::title {
+  subcontrol-origin: margin;
+  left: 12px;
+  padding: 0 6px;
+  color: #344054;
+}
+
+QFrame#panelSchedule QLabel#cardTitle { color: #175cd3; }
+QFrame#panelCalendar QLabel#cardTitle { color: #027a48; }
+QFrame#panelNotes QLabel#cardTitle { color: #b54708; }
+QFrame#panelChat QLabel#cardTitle { color: #0b4a6b; }
+
+QTabWidget::pane {
+  border: 1px solid #e6e9f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+QTabBar::tab {
+  background: #f2f4f7;
+  border: 1px solid #e6e9f0;
+  border-bottom: none;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  padding: 8px 12px;
+  margin-right: 4px;
+  color: #344054;
+}
+
+QTabBar::tab:selected {
+  background: #ffffff;
+  color: #101828;
+}
+
+QTableView, QListWidget, QCalendarWidget {
+  border: 1px solid #e6e9f0;
+  border-radius: 12px;
+  background: #ffffff;
+  selection-background-color: #d8f0ff;
+  selection-color: #0b4a6b;
+}
+
+QHeaderView::section {
+  background: #f2f4f7;
+  padding: 8px 10px;
+  border: none;
+  border-bottom: 1px solid #e6e9f0;
+  font-weight: 600;
+  color: #344054;
+}
+
+QProgressBar {
+  border: 1px solid #e6e9f0;
+  border-radius: 10px;
+  text-align: center;
+  background: #f2f4f7;
+  height: 18px;
+}
+
+QProgressBar::chunk {
+  background: #55b7e8;
+  border-radius: 10px;
+}
+
+ 
+
+QPushButton[variant="primary"] {
+  background: #55b7e8;
+  color: #0b0b0b;
+  border: none;
+  border-radius: 27px;
+  font-size: 18px;
+}
+
+QPushButton[variant="primary"]:pressed {
+  background: #43a8db;
+}
+
+QPushButton[variant="secondary"] {
+  background: #eef1f7;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+QPushButton[variant="secondary"]:pressed {
+  background: #e3e7f0;
+}
+
+QPushButton[variant="link"] {
+  background: transparent;
+  border: none;
+  color: #0b4a6b;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+QPushButton {
+  padding: 8px 12px;
+}
+
+QPushButton:hover[variant="secondary"] {
+  background: #e7ecf5;
+}
+
+QPushButton:hover[variant="primary"] {
+  background: #4fb2e4;
+}
+
+QPushButton[variant="danger"] {
+  background: #fdecec;
+  color: #7a271a;
+  border: 1px solid #f7c6c7;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+QPushButton:hover[variant="danger"] {
+  background: #fbdada;
+}
+
+QLabel#userLabel {
+  color: #344054;
+  font-weight: 600;
+}
+
+/* ── Pomodoro / Focus Timer ─────────────────────────────────────────────── */
+
+QFrame#pomodoroCard {
+  background: #ffffff;
+  border: 1px solid #e6e9f0;
+  border-radius: 20px;
+  min-width: 480px;
+  max-width: 560px;
+}
+
+QLabel#pomodoroMode {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #667085;
+  text-transform: uppercase;
+}
+
+QLabel#pomodoroClock {
+  font-size: 80px;
+  font-weight: 700;
+  color: #101828;
+  letter-spacing: -2px;
+}
+
+QLabel#pomodoroSessions {
+  font-size: 13px;
+  color: #667085;
+}
+
+/* ── Statistics page ────────────────────────────────────────────────────── */
+
+QFrame#statCard {
+  background: #ffffff;
+  border: 1px solid #e6e9f0;
+  border-radius: 14px;
+}
+
+QLabel#statLabel {
+  font-size: 12px;
+  color: #667085;
+  font-weight: 600;
+}
+
+/* ── Welcome Tour ───────────────────────────────────────────────────────── */
+
+QFrame#tourCard {
+  background: #ffffff;
+  border: 1px solid #e6e9f0;
+  border-radius: 16px;
+}
+
+QLabel#tourIcon {
+  font-size: 52px;
+}
+
+QLabel#tourTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #101828;
+}
+
+QLabel#tourDesc {
+  font-size: 13px;
+  color: #344054;
+  line-height: 1.6;
+}
+
+QLabel#tourHint {
+  font-size: 12px;
+  font-weight: 600;
+  color: #55b7e8;
+  padding: 6px 12px;
+  background: #eef8fd;
+  border-radius: 8px;
+}
+
+QLabel#tourDotActive {
+  font-size: 10px;
+  color: #55b7e8;
+}
+
+QLabel#tourDotInactive {
+  font-size: 10px;
+  color: #d0d5dd;
+}
